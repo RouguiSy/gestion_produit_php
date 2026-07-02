@@ -8,3 +8,4 @@
 
 
     createProduct();
+    archiverProduit ();
