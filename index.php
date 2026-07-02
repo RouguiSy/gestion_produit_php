@@ -9,3 +9,4 @@
 
     createProduct();
     archiverProduit ();
+    creerProduct();
